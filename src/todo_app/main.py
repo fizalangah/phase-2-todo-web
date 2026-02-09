@@ -1,5 +1,7 @@
 from todo_app.services.task_service import TaskService
 
+import utils.transport
+import utils.session
 def display_menu():
     """Displays the main menu options to the user."""
     print("\n--- To-Do List Application ---")
